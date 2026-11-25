@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "DocuConvert",
+    "slug": "docuconvert",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0D0D",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/icon.png"
+    },
+    "android": {
+      "package": "com.docuconvert.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.docuconvert.app"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-sharing",
+      "expo-status-bar"
+    ]
+  }
+}
